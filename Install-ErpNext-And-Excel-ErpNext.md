@@ -68,4 +68,9 @@ bench --site excel_erpnext.localhost install-app excel_erpnext
 ```
 bench start
 ```
+**Brows your localhost**
+```
+http://excel_erpnext.localhost:8000/
+```
+
 
