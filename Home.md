@@ -20,9 +20,7 @@ Install Remote - Containers for VSCode [VS Code Remote Container Extension](http
 **Setup first bench**
 ```
 bench init --skip-redis-config-generation --frappe-branch version-12 --python python3.7 frappe-bench
-
 cd frappe-bench
-
 ```
 **Setup hosts**
 
@@ -47,4 +45,26 @@ For any reason the above commands fail, set the values in `common_site_config.js
 **Create a new site with bench**
 ```
 bench new-site excel_erpnext.localhost --mariadb-root-password 123 --admin-password admin --no-mariadb-socket
+```
+**Enable Developer Mode**
+```
+bench --site excel_erpnext.localhost set-config developer_mode 1
+```
+**Clear Cache**
+```
+bench --site excel_erpnext.localhost clear-cache
+```
+**Install ERPNext Apps**
+```
+bench get-app --branch version-12 erpnext https://github.com/frappe/erpnext.git
+bench --site excel_erpnext.localhost install-app erpnext
+```
+**Install Excel ERPNext Apps**
+```
+bench get-app --branch version-12 excel_erpnext https://gitlab.com/castlecraft/excel_erpnext.git
+bench --site excel_erpnext.localhost install-app excel_erpnext
+```
+**Start Apps**
+```
+bench start
 ```
