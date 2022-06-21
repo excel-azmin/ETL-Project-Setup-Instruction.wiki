@@ -1,6 +1,6 @@
 **Install Frappe, ERPNext & Excel-ERPNext**
 
-`cd desktop`
+`cd Desktop`
 
 `git clone https://github.com/frappe/frappe_docker.git`
 
@@ -89,7 +89,7 @@ http://excel_erpnext.localhost:8000/
 ``` 
 
 **Login**
-* Username : shaid
-* Password : Shaid@123
+* Username : `shaid`
+* Password : `Shaid@123`
 
 
