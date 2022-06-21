@@ -78,5 +78,18 @@ http://excel_erpnext.localhost:8000/
 Download the `mongodb` database from [here](https://files-for-excel-bd.s3.ap-southeast-1.amazonaws.com/20220612_060135/20220612_060135-testerp_excelbd_com-database.sql.gz). After complete the download extract file & past on frappe-bench directory.
 
 * Create new `terminal` in your VS Code
-* Run this command to restore database it will take some time to successfully restore database.
+* Run this command to restore database.
 ```
+bench --site mysite.localhost --force restore 20211024_150012-testerp_excelbd_com-database.sql.gz
+```
+* It will take some time to successfully restore database. 
+**Brows your localhost**
+```
+http://excel_erpnext.localhost:8000/
+``` 
+
+**Login**
+* Username : shaid
+* Password : Shaid@123
+
+
