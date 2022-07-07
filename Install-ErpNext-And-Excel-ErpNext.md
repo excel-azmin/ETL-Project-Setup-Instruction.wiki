@@ -93,7 +93,7 @@ Download the `mariadb` database from [here](https://files-for-excel-bd.s3.ap-sou
 * Create new `terminal` in your VS Code
 * Run this command to restore database.
 ```
-bench --site mysite.localhost --force restore 20211024_150012-testerp_excelbd_com-database.sql.gz
+bench --site excel_erpnext.localhost --force restore 20211024_150012-testerp_excelbd_com-database.sql.gz
 ```
 * It will take some time to successfully restore database. 
 
