@@ -30,6 +30,13 @@ Install Remote - Containers for VSCode [VS Code Remote Container Extension](http
 * `code .`
 * Launch the command, from Command Palette (Ctrl + Shift + P) `Remote-Containers: Reopen in Container`. You can also click in the bottom left corner to access the remote container menu.
 
+**Setup Environment**
+```
+pip3.7 install virtualenv
+python3.7 -m virtualenv venv
+source venv/bin/active
+```
+
 **Setup first bench**
 ```
 bench init --skip-redis-config-generation --frappe-branch version-12 --python python3.7 frappe-bench
