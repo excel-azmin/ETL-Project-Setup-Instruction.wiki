@@ -6,7 +6,10 @@
 
 Copy example devcontainer config from `devcontainer-example` to `.devcontainer`
 
-`cp -R devcontainer-example .devcontainer`
+```
+cp -R devcontainer-example .devcontainer
+cp -R development/vscode-example development/.vscode
+```
 
 **Add Extra Host**
 
