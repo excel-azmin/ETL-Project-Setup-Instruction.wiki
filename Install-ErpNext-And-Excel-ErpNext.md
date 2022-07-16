@@ -36,8 +36,8 @@ Install Remote - Containers for VSCode [VS Code Remote Container Extension](http
 **Setup Environment**
 ```
 pip3.7 install virtualenv
-python3.7 -m virtualenv MyVenv
-source MyVenv/bin/active
+python3.7 -m virtualenv MyEnv
+source MyEnv/bin/active
 ```
 
 **Setup first bench**
