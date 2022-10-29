@@ -85,7 +85,7 @@ http://excel_erpnext.localhost:8000/
 
 # Restore Database 
 
-Download the `mariadb` database from [here](https://files-for-excel-bd.s3.ap-southeast-1.amazonaws.com/20220612_060135/20220612_060135-testerp_excelbd_com-database.sql.gz). After complete the download extract file & past on frappe-bench directory.
+Download the `mariadb` database from [here](https://files-for-excel-bd.s3.ap-southeast-1.amazonaws.com/testerp+Oct4+post-migration/20221002_060134-testerp_excelbd_com-database.sql.gz). After complete the download extract file & past on frappe-bench directory.
 
 * Create new `terminal` in your VS Code
 * Run this command to restore database.
